@@ -1,0 +1,24 @@
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Логи
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime данных
+mysql/data/
